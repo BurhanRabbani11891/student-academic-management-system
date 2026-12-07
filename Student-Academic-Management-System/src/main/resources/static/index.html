@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Student<span>Hub</span></h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#students">Students</a>
+                <a href="#add-student">Add Student</a>
+                <a href="#reports">Reports</a>
+                <a href="#settings">Settings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                Student Management System
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome to Student Management System</p>
+                </div>
+
+                <div class="profile">
+                    <div class="avatar">A</div>
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <h2>05</h2>
+                    <p>Registered students</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Departments</h3>
+                    <h2>03</h2>
+                    <p>Available departments</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Average GPA</h3>
+                    <h2>9.0</h2>
+                    <p>Overall student GPA</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Students</h3>
+                    <h2>05</h2>
+                    <p>Currently registered</p>
+                </div>
+
+            </section>
+
+            <!-- Student Table -->
+            <section class="student-section" id="students">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Recent Students</h2>
+                        <p>Manage your registered students</p>
+                    </div>
+
+                    <button id="addStudentBtn">
+                        + Add Student
+                    </button>
+
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                                <th>Department</th>
+                                <th>Phone</th>
+                                <th>GPA</th>
+                            </tr>
+                        </thead>
+
+                        <!-- Student records will be loaded through JavaScript -->
+                        <tbody id="studentTableBody">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
